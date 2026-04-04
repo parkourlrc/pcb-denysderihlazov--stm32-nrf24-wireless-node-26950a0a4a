@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "New_Library")(type "KiCad")(uri "${KIPRJMOD}/Libs/New_Library.kicad_sym")(options " pwr_sym_only")(descr ""))
+  (lib (name "G431_Nucleo")(type "KiCad")(uri "${KIPRJMOD}/Libs/G431_Nucleo.kicad_sym")(options "")(descr ""))
+  (lib (name "Switch_chinesse")(type "KiCad")(uri "${KIPRJMOD}/Libs/Switch_chinesse.kicad_sym")(options "")(descr ""))
+)
