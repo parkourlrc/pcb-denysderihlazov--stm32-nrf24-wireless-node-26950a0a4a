@@ -1,0 +1,5 @@
+- MCU: STM32G431KBT6
+- Radio: nRF24L01+
+- OLED Display: SSD1306
+- Framework: STM32 HAL
+- Description: simple wireless node with RX/TX and OLED output
